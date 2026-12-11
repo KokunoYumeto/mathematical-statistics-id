@@ -295,7 +295,10 @@ try {
         if (destination.pathname === location.pathname && destination.hash) {
           node.setAttribute("href", destination.hash);
         } else {
-          node.setAttribute("href", "https://doi.org/10.5281/zenodo.22059763");
+          node.setAttribute(
+            "href",
+            "https://kokunoyumeto.github.io/mathematical-statistics-id" + destination.pathname + destination.hash,
+          );
         }
       }
     });

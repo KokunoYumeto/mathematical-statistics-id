@@ -205,7 +205,7 @@ LOCAL_URLS = {
 EDITION_NOTICE = r'''
 	<section class="edition-notice" data-o006-edition-notice="v1">
 		<p><strong>Pemberitahuan edisi.</strong> Terjemahan Bahasa Indonesia ini mengadaptasi <a href="https://www.randomservices.org/random/">Random: Probabilitas, Statistika Matematis, dan Proses Stokastik</a> karya Kyle Siegrist. Perubahan pada halaman ini mencakup penerjemahan, ID stabil tambahan, tautan lokal untuk bagian inti yang diterjemahkan, tautan HTTPS resmi untuk bahan pelengkap, koreksi terbatas pada notasi hipotesis, markup daftar, syarat uji tanda, serta tanda statistik dan nilai kritis pada jawaban yang dicatat dalam daftar koreksi edisi.</p>
-		<p>Provenans terjemahan: OpenAI Codex gpt-5.6-sol, Ultra. Kredit penulis sumber dan kontributor manusia tetap dipertahankan.</p>
+		<p>Provenans terjemahan: OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra). Kredit penulis sumber dan kontributor manusia tetap dipertahankan.</p>
 		<p>Situs asal menyatakan <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, sedangkan halaman <a href="https://www.randomservices.org/random/Credits.html">Kredit</a> menautkan <a href="https://creativecommons.org/licenses/by/1.0/">CC BY 1.0</a>; perbedaan ini dipertahankan. Edisi independen ini tidak didukung maupun disahkan oleh Kyle Siegrist atau Random Services. Tautan ke aplikasi, data, dan biografi tidak menyatakan hak untuk mendistribusikan ulang materi tersebut.</p>
 	</section>'''
 

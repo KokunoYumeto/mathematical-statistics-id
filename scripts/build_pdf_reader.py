@@ -93,7 +93,7 @@ ARIAL = Path(r"C:\Windows\Fonts\arial.ttf")
 ARIAL_BOLD = Path(r"C:\Windows\Fonts\arialbd.ttf")
 PUBLICATION_DATE = "24 Agustus 2026"
 FIXED_PDF_DATE = "D:20260824000000+02'00'"
-TRANSLATION_PROVENANCE = "OpenAI Codex gpt-5.6-sol, Ultra"
+TRANSLATION_PROVENANCE = "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)"
 STATUS = "complete-29-of-29"
 INVENTORY_SCHEMA = "o006.random.pdf-render-inventory.v1"
 RENDER_RESULT_SCHEMA = "o006.random.pdf-render-result.v3"
@@ -138,7 +138,7 @@ DOCUMENTS: tuple[dict[str, Any], ...] = (
 
 PDF_METADATA = {
     "/Title": "Statistika Matematis - Edisi Bahasa Indonesia (id-ID)",
-    "/Author": "Kyle Siegrist; edisi Bahasa Indonesia oleh Kokuno Yumeto",
+    "/Author": "Kyle Siegrist; edisi Bahasa Indonesia oleh OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
     "/Subject": "complete-29-of-29 - edisi lengkap korpus Random yang dibatasi",
     "/Keywords": "statistika matematis, Bahasa Indonesia, sumber pendidikan terbuka, edisi lengkap",
     "/Creator": "O006 deterministic complete-reader pipeline",
@@ -543,7 +543,7 @@ def build_front_matter(path: Path, page_counts: list[int]) -> int:
     y -= 8
     y = wrap(
         c,
-        "Penyusunan edisi Bahasa Indonesia: Kokuno Yumeto. Seluruh kredit sumber dan kontributor manusia dipertahankan.",
+        "Penerbit edisi Bahasa Indonesia: Kokuno Yumeto. Seluruh kredit sumber dan kontributor manusia dipertahankan.",
         50,
         y,
         width - 120,
@@ -589,7 +589,7 @@ def build_front_matter(path: Path, page_counts: list[int]) -> int:
         ),
         (
             "Provenans dan kredit",
-            f"Penyusunan edisi Bahasa Indonesia: Kokuno Yumeto. Provenans terjemahan dan produksi: {TRANSLATION_PROVENANCE}. Seluruh kredit bagi Kyle Siegrist, sumber asli, dan kontributor manusia dipertahankan.",
+            f"Penerbit edisi Bahasa Indonesia: Kokuno Yumeto. Provenans terjemahan dan produksi: {TRANSLATION_PROVENANCE}. Seluruh kredit bagi Kyle Siegrist, sumber asli, dan kontributor manusia dipertahankan.",
         ),
         (
             "Aset eksternal dan non-endorsement",
@@ -613,7 +613,7 @@ def build_front_matter(path: Path, page_counts: list[int]) -> int:
         ("Kredit", "https://www.randomservices.org/random/Credits.html"),
         ("CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/"),
         ("CC BY 1.0", "https://creativecommons.org/licenses/by/1.0/"),
-        ("DOI edisi", "https://doi.org/10.5281/zenodo.22059763"),
+        ("Rilis edisi", "https://github.com/kokunoyumeto/mathematical-statistics-id/releases"),
         ("Paket sumber", "https://github.com/kokunoyumeto/mathematical-statistics-id"),
     )
     c.setFont(regular, 7.9)

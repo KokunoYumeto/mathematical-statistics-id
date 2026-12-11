@@ -1,15 +1,15 @@
 {
   "schema": "o006.random.pdf-reader-receipt.v3",
-  "translation_provenance": "OpenAI Codex gpt-5.6-sol, Ultra",
+  "translation_provenance": "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
   "status": "complete-29-of-29",
   "canonical_metadata": {
     "/Title": "Statistika Matematis - Edisi Bahasa Indonesia (id-ID)",
-    "/Author": "Kyle Siegrist; edisi Bahasa Indonesia oleh Kokuno Yumeto",
+    "/Author": "Kyle Siegrist; edisi Bahasa Indonesia oleh OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
     "/Subject": "complete-29-of-29 - edisi lengkap korpus Random yang dibatasi",
     "/Keywords": "statistika matematis, Bahasa Indonesia, sumber pendidikan terbuka, edisi lengkap",
     "/Creator": "O006 deterministic complete-reader pipeline",
     "/Producer": "pypdf + ReportLab + Chromium",
-    "/TranslationProvenance": "OpenAI Codex gpt-5.6-sol, Ultra",
+    "/TranslationProvenance": "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
     "/EditionStatus": "complete-29-of-29",
     "/CreationDate": "D:20260824000000+02'00'",
     "/ModDate": "D:20260824000000+02'00'"
@@ -17,8 +17,8 @@
   "source_documents": 29,
   "physical_pages": 255,
   "content_physical_pages": 250,
-  "bytes": 118920837,
-  "sha256": "556a589cfdd54c9a7e7b5022976371ce31b68e11f947484bbc40cf7a6849a5bc",
+  "bytes": 16468416,
+  "sha256": "b7987545e68986ccd8bd268167341cd1a4ae10e93e7761a059bc84b8bfe6d7e6",
   "filename": "statistika-matematis-id-reader.pdf",
   "front_matter_pages": 5,
   "toc_pages": 3,
@@ -2407,8 +2407,8 @@
   ],
   "license": {
     "path": "LICENSE.md",
-    "bytes": 2162,
-    "sha256": "1cd59cc44cb5c7cbf1a171d8920f6346b6577b7e2057e059c08258117e56565d"
+    "bytes": 3097,
+    "sha256": "c8ac7845516197a8d702cf8cabb4f4d9d419c6086c5e14d843eeb206200d2359"
   },
   "pdf_notice_policy": {
     "schema": "o006.random.pdf-notice-policy.v1",
@@ -2684,5 +2684,26 @@
         "footer_extra_elements": 0
       }
     ]
+  },
+  "post_build_correction": {
+    "date": "2026-12-11",
+    "kind": "in-place correction of the PDF this receipt describes (PyMuPDF), not a rebuild",
+    "base_pdf": {
+      "bytes": 118920837,
+      "sha256": "556a589cfdd54c9a7e7b5022976371ce31b68e11f947484bbc40cf7a6849a5bc"
+    },
+    "pages_with_changed_text": [
+      1,
+      2
+    ],
+    "changes": [
+      "cover and rights page: 'Penyusunan edisi Bahasa Indonesia: Kokuno Yumeto' -> 'Penerbit edisi Bahasa Indonesia: Kokuno Yumeto' (the edition was made by AI; the account publishes it)",
+      "cover and rights page: provenance 'OpenAI Codex gpt-5.6-sol, Ultra' -> 'OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)'",
+      "rights page: 'DOI edisi: https://doi.org/10.5281/zenodo.22059763' (record deleted; doi.org answers with Zenodo's 410) -> 'Rilis edisi: https://github.com/kokunoyumeto/mathematical-statistics-id/releases'",
+      "261 link annotations to the same DOI, put there by scripts/render_pdf_pages.mjs in place of links to other pages of the edition, -> the referenced page of the online reader https://kokunoyumeto.github.io/mathematical-statistics-id/<path>",
+      "/Author and /TranslationProvenance as in canonical_metadata"
+    ],
+    "checks": "pages 3-255 render pixel-identical to the base PDF (MuPDF at 60 dpi, Poppler at 72 dpi); pages 1-2 read at 110 dpi; every page keeps its number of links; each retargeted link checked against the reader page's anchor it stands for",
+    "builder_note": "builder_sha256 and renderer_sha256 are the tools that built the base PDF; both now write the corrected statements and links, so a replay gives a new rendering, not these bytes"
   }
 }

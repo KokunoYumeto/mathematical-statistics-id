@@ -7,7 +7,8 @@ PDF.
 
 ## Cara pembuatan
 
-Terjemahan dan penyuntingan edisi dikerjakan oleh AI: OpenAI Codex gpt-5.6-sol, Ultra. Formula, bukti, latihan,
+Terjemahan dan penyuntingan edisi dikerjakan oleh AI: OpenAI Codex (gpt-5.6-sol dengan reasoning effort
+ultra). Formula, bukti, latihan,
 rincian dan jawaban, struktur, ID sumber, tautan, aset, dan atribusi dipertahankan; koreksi sumber dicatat. Pemeriksaan:
 29 dari 29 rute lulus QA peramban pada tampilan desktop (1280×900) dan seluler (390×844) tanpa gambar hilang, galat
 MathJax, atau luapan halaman; seluruh 255 halaman PDF dirasterkan dan diperiksa.
@@ -20,8 +21,8 @@ kesalahan.
 ## Isi dan cara memulai
 
 - [Pembaca web](https://kokunoyumeto.github.io/mathematical-statistics-id/).
-- [Rilis edisi lengkap](https://github.com/KokunoYumeto/mathematical-statistics-id/releases/tag/v2026.08.24.29):
-  [PDF (255 halaman A4)](https://github.com/KokunoYumeto/mathematical-statistics-id/releases/download/v2026.08.24.29/statistika-matematis-id-reader.pdf).
+- [Rilis edisi lengkap](https://github.com/KokunoYumeto/mathematical-statistics-id/releases/tag/v2026.12.11.29):
+  [PDF (255 halaman A4)](https://github.com/KokunoYumeto/mathematical-statistics-id/releases/download/v2026.12.11.29/statistika-matematis-id-reader.pdf).
 - Repositori: pembaca HTML luring di `build/html-id/`, backend netral-lokal (6.567 entitas, 9.035 relasi) di
   `backend/`, sumber di `source/`, skrip di `scripts/`.
 
@@ -50,6 +51,10 @@ dapat diberikan melalui `O006_NODE`, `O006_PLAYWRIGHT_DIR`, dan `O006_CHROME`.
 ## Hak
 
 Laman resmi *Random* menyebut lisensi Creative Commons Attribution 2.0, sedangkan laman `Credits.html` menautkan CC BY
-1.0; materi sumber tetap tunduk pada pemberitahuan upstream yang berlaku. Kecuali dinyatakan lain untuk suatu komponen,
-terjemahan dan materi edisi tersedia menurut CC BY 2.0; MathJax 3.1.2 menurut Apache License 2.0. Lihat
-[LICENSE.md](LICENSE.md).
+1.0; materi sumber tetap tunduk pada pemberitahuan upstream yang berlaku, begitu pula terjemahan Bahasa Indonesianya, yang
+membawa materi itu: pertahankan atribusi, tautan lisensi, dan pemberitahuan perubahan saat mendistribusikannya ulang.
+
+Materi edisi sendiri dikerjakan oleh AI dan tidak memiliki pengarang manusia; menurut pemahaman kami materi itu tidak
+dilindungi hak cipta. Sejauh ada hak kami atasnya, termasuk atas terjemahan, hak itu didedikasikan ke domain publik
+dengan [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Dedikasi itu tidak memberikan hak apa pun atas
+karya Kyle Siegrist. MathJax 3.1.2 tersedia menurut Apache License 2.0. Lihat [LICENSE.md](LICENSE.md).

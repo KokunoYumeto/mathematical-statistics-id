@@ -40,7 +40,7 @@ RUNTIME_RECEIPT = RUNTIME_ROOT / "RUNTIME_RECEIPT.json"
 RUNTIME_READER_PATH = PurePosixPath("MathJax/input/tex/extensions/boldsymbol.js")
 RUNTIME_BYTES = 4709
 RUNTIME_SHA256 = "716cf8735d00abfb1627f8adbbf4aeb915ac9b5c55d47aeaf276e73dac6a2aa1"
-TRANSLATION_PROVENANCE = "OpenAI Codex gpt-5.6-sol, Ultra"
+TRANSLATION_PROVENANCE = "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)"
 CORE_DOCUMENT_COUNT = 29
 
 SOURCE_MANIFEST_HEADER = (
@@ -111,8 +111,8 @@ TARGETS = (
 
 TARGET_ONLY_SUPPORT = {
     PurePosixPath("random/interval/Tails-id.svg"): {
-        "bytes": 2150,
-        "sha256": "b218a05a39687f1e5c7bf0a14c1702b49e6ce24129e378ede2bcfa7a9fe2c151",
+        "bytes": 2171,
+        "sha256": "7d535ff5e1f3f69b55b5491f61145d441f7b7a7a055825b6b5399930432b28e5",
         "purpose": "reader_support_target_only_corrected_figure",
     },
 }
@@ -2283,6 +2283,13 @@ def licences_index() -> bytes:
         "atau mengesahkan edisi ini.</p>\n"
         f"<p>Provenans terjemahan: {TRANSLATION_PROVENANCE}. Catatan ini tidak "
         "menggantikan kredit sumber atau kontributor manusia.</p>\n"
+        "<p>Terjemahan ini membawa teks Random karya Kyle Siegrist, sehingga tetap tunduk "
+        "pada pemberitahuan lisensi sumber di bawah ini, dengan atribusi dan pemberitahuan "
+        "perubahan. Materi edisi sendiri dikerjakan oleh AI dan tidak memiliki pengarang "
+        "manusia; menurut pemahaman kami materi itu tidak dilindungi hak cipta. Sejauh ada "
+        "hak kami atasnya, termasuk atas terjemahan, hak itu didedikasikan ke domain publik "
+        'dengan <a href="CC0-1.0-legalcode.txt">CC0 1.0</a>. Dedikasi itu tidak memberikan '
+        "hak apa pun atas karya Kyle Siegrist.</p>\n"
         '<p><a href="https://www.randomservices.org/random/">Karya sumber</a>. '
         'Laman utama menautkan <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>; '
         '<a href="https://www.randomservices.org/random/Credits.html">laman kredit</a> '

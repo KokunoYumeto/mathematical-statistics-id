@@ -188,7 +188,7 @@ LOCAL_URLS = {
 EDITION_NOTICE = r'''
 \t<section class="edition-notice" data-o006-edition-notice="v1">
 \t\t<p><strong>Pemberitahuan edisi.</strong> Terjemahan Bahasa Indonesia ini mengadaptasi <a href="https://www.randomservices.org/random/">Random: Probability, Mathematical Statistics, and Stochastic Processes</a> karya Kyle Siegrist. Perubahan pada halaman ini mencakup penerjemahan, penambahan ID halaman stabil, pengalihan tautan korpus yang telah diterjemahkan ke edisi lokal, pengalihan tautan korpus di luar lingkup ke sumber HTTPS resmi, pengubahan tautan pelengkap menjadi HTTPS resmi, serta koreksi HTML dan matematis terbatas yang dicatat dalam daftar koreksi edisi.</p>
-\t\t<p>Penerjemahan dan rekayasa edisi dilakukan dengan OpenAI Codex gpt-5.6-sol, Ultra, atas instruksi pengguna. Seluruh kredit bagi sumber, penulis, dan kontributor manusia tetap dipertahankan.</p>
+\t\t<p>Penerjemahan dan rekayasa edisi dikerjakan oleh OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra) atas instruksi pengguna. Seluruh kredit bagi sumber, penulis, dan kontributor manusia tetap dipertahankan.</p>
 \t\t<p>Situs asal menyatakan <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, sedangkan halaman <a href="https://www.randomservices.org/random/Credits.html">Kredit</a> menautkan <a href="https://creativecommons.org/licenses/by/1.0/">CC BY 1.0</a>; perbedaan ini dipertahankan. Edisi independen ini tidak didukung maupun disahkan oleh Kyle Siegrist atau Random Services. Tautan ke aplikasi, data, dan biografi pihak ketiga tidak menyatakan hak untuk mendistribusikan ulang materi tersebut.</p>
 \t</section>'''
 
@@ -354,7 +354,7 @@ def main() -> None:
         "galat tipe I",
         "fungsi kuasa",
         "Nilai-\\(P\\)",
-        "OpenAI Codex gpt-5.6-sol, Ultra",
+        "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
         'data-o006-edition-notice="v1"',
     )
     for phrase in required:

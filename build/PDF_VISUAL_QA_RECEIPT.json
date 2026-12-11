@@ -3,8 +3,8 @@
   "result": "pass",
   "pdf": {
     "path": "output/pdf/statistika-matematis-id-reader.pdf",
-    "bytes": 118920837,
-    "sha256": "556a589cfdd54c9a7e7b5022976371ce31b68e11f947484bbc40cf7a6849a5bc",
+    "bytes": 16468416,
+    "sha256": "b7987545e68986ccd8bd268167341cd1a4ae10e93e7761a059bc84b8bfe6d7e6",
     "physical_pages": 255,
     "page_size_points": [
       595.276,
@@ -25,7 +25,7 @@
     "edge_clipping_candidates": 0,
     "minimum_ink_ratio": 0.006336782030639736,
     "median_ink_ratio": 0.08800754037207671,
-    "maximum_ink_ratio": 0.994888727701701
+    "maximum_ink_ratio": 0.9948847423041974
   },
   "manual_visual_review": {
     "contact_sheets": 13,

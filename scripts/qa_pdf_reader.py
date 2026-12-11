@@ -140,13 +140,13 @@ def main() -> None:
         "Atribusi, Lisensi, dan Pemberitahuan Edisi",
         "CC BY 2.0",
         "CC BY 1.0",
-        "OpenAI Codex gpt-5.6-sol, Ultra",
+        "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
         "tidak didukung maupun disahkan",
         "https://www.randomservices.org/random/",
         "https://www.randomservices.org/random/Credits.html",
         "https://creativecommons.org/licenses/by/2.0/",
         "https://creativecommons.org/licenses/by/1.0/",
-        "https://doi.org/10.5281/zenodo.22059763",
+        "https://github.com/kokunoyumeto/mathematical-statistics-id/releases",
         "https://github.com/kokunoyumeto/mathematical-statistics-id",
     ):
         if " ".join(required.split()) not in rights_text_normalized:

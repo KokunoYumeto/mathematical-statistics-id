@@ -781,13 +781,13 @@ NOTICE_MARKUP_SHA256 = {
     PurePosixPath("random/interval/Bernoulli.html"): "c0bc29c0d3e40f297c98497194071a4ad65d3f8ed305ea9ac0ccbe79f1af28e9",
     PurePosixPath("random/interval/BivariateNormal.html"): "5e2ba6a35ba3f3dfe00d40e610f13ab442ef7ac00a446bab017b96da5fb0f57c",
     PurePosixPath("random/interval/Bayes.html"): "8e92ce4d061d06c2b39cd110b3f933357237a79f23356ff65bb401e08e83945b",
-    PurePosixPath("random/hypothesis/index.html"): "3e5edd78f8638d493625dd766cea1f463ef08b5fa40d7d9bd88081836bee599c",
-    PurePosixPath("random/hypothesis/Introduction.html"): "82494825251a35253a6a24d3dc6b058f66005b06df5a4d497191daf9ad5b3e26",
-    PurePosixPath("random/hypothesis/Normal.html"): "01396f2e25457e3ecf1f6226e765d04adea017213ba54d21d8b1eab640987a3d",
-    PurePosixPath("random/hypothesis/Bernoulli.html"): "d8a2f6a18f85011ec775010cc9d0ae1335801d9c20b0d8a461372c23842fdbf5",
-    PurePosixPath("random/hypothesis/BivariateNormal.html"): "01396f2e25457e3ecf1f6226e765d04adea017213ba54d21d8b1eab640987a3d",
-    PurePosixPath("random/hypothesis/Likelihood.html"): "cc99bcf53d066f8f0492becc684f601aa5745b02df5cbd93fe079bdf586f5d69",
-    PurePosixPath("random/hypothesis/ChiSquare.html"): "64360d3e1fef894468fdba21251f236cfb4efc6ede9e35bda0a0a7f84751d4ef",
+    PurePosixPath("random/hypothesis/index.html"): "076d6e05ff2610a699468b6e31c758a8a06d0fbb937e9272393d8b8e500f4524",
+    PurePosixPath("random/hypothesis/Introduction.html"): "51a619c1e67cdbd50162c90971a06d3c08566c997f0fb351f92c1957a4e6cbf7",
+    PurePosixPath("random/hypothesis/Normal.html"): "1b731bd7ce3e9b437633aa31485484b6c7e1ce3efba9c885ea2bf775bf3301e8",
+    PurePosixPath("random/hypothesis/Bernoulli.html"): "9890c6543ebd9ff143f9c36d56447edf29a8dbf126f8a080819d23a830edbf59",
+    PurePosixPath("random/hypothesis/BivariateNormal.html"): "1b731bd7ce3e9b437633aa31485484b6c7e1ce3efba9c885ea2bf775bf3301e8",
+    PurePosixPath("random/hypothesis/Likelihood.html"): "19716f6792a0bcb1de5b9bef4dff0a7290c21bf61f58c6152103a669ba18f5ad",
+    PurePosixPath("random/hypothesis/ChiSquare.html"): "d1d13ae206d7cf7f0b487527248cf0d3050b32325cbbd5e6cc68260b423a562d",
 }
 NOTICE_LINKS = (
     "https://www.randomservices.org/random/",
@@ -1795,8 +1795,8 @@ def check_target_only_assets() -> list[dict[str, Any]]:
     expected = (
         (
             PurePosixPath("random/interval/Tails-id.svg"),
-            2150,
-            "b218a05a39687f1e5c7bf0a14c1702b49e6ce24129e378ede2bcfa7a9fe2c151",
+            2171,
+            "7d535ff5e1f3f69b55b5491f61145d441f7b7a7a055825b6b5399930432b28e5",
         ),
     )
     results: list[dict[str, Any]] = []

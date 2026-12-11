@@ -4282,14 +4282,14 @@
     ],
     "generated": [
       {
-        "bytes": 1442,
+        "bytes": 1492,
         "reader_relative_path": "index.html",
-        "sha256": "b0a8c8bfe64aa05db5a5320d19a12ffce938cf5aec909f3d8794844b0321ba0e"
+        "sha256": "c5539470293e03f0c382999f2c7c0bdc31ef786b16c8038eed513922aacd45a9"
       },
       {
-        "bytes": 1396,
+        "bytes": 1978,
         "reader_relative_path": "licenses/index.html",
-        "sha256": "3b4d2d544e79bd6cbf5ecec73314de7eeaf0007861927ec552650c8ecd709184"
+        "sha256": "6c2c9f19c398c55a4ad2abdfdfeee211f15eabd361029e9b31dedf0a751ea690"
       }
     ],
     "licenses": [
@@ -4353,10 +4353,10 @@
     "target_only_support": [
       {
         "authority_backed": false,
-        "bytes": 2150,
+        "bytes": 2171,
         "purpose": "reader_support_target_only_corrected_figure",
         "relative_path": "random/interval/Tails-id.svg",
-        "sha256": "b218a05a39687f1e5c7bf0a14c1702b49e6ce24129e378ede2bcfa7a9fe2c151"
+        "sha256": "7d535ff5e1f3f69b55b5491f61145d441f7b7a7a055825b6b5399930432b28e5"
       }
     ],
     "targets": [
@@ -4537,59 +4537,59 @@
         "status": "complete"
       },
       {
-        "bytes": 11004,
+        "bytes": 11029,
         "ledger_target_path": "source/id-ID/random/hypothesis/index.html",
         "ordinal": 23,
         "relative_path": "random/hypothesis/index.html",
-        "sha256": "b62fab08942335d949d1215343b940deae14c53d0838546b822f94bc525a1f92",
+        "sha256": "a8cad1d3cea3ae86b8a365375e951866042010350d99e86071f495d2f4608f1a",
         "status": "complete"
       },
       {
-        "bytes": 22835,
+        "bytes": 22858,
         "ledger_target_path": "source/id-ID/random/hypothesis/Introduction.html",
         "ordinal": 24,
         "relative_path": "random/hypothesis/Introduction.html",
-        "sha256": "9f7f70b22feb389a995fc6a672a1205bdb8d1b9be5904d20b393d92cfdf572b6",
+        "sha256": "0c51225f56cf1f7807e38e34294f7dc9407dd18fae39a9bd63d7b7d70a97ac43",
         "status": "complete"
       },
       {
-        "bytes": 45674,
+        "bytes": 45697,
         "ledger_target_path": "source/id-ID/random/hypothesis/Normal.html",
         "ordinal": 25,
         "relative_path": "random/hypothesis/Normal.html",
-        "sha256": "950c0a21622a7a4fc0619e5dc6880cdfa6925ad6e43fac4013d4e3cffb7ccf14",
+        "sha256": "9f7c652cab218d49948fec1b80d37244d3373a306d80cafe04b35c9c44e70469",
         "status": "complete"
       },
       {
-        "bytes": 25254,
+        "bytes": 25279,
         "ledger_target_path": "source/id-ID/random/hypothesis/Bernoulli.html",
         "ordinal": 26,
         "relative_path": "random/hypothesis/Bernoulli.html",
-        "sha256": "168ff2a166b5edb072769ce0f864643c885ee7d21d86fdaa2d5b972d6f8b63b6",
+        "sha256": "70f8e25693645a1f9eb17aa4a431ab58d8d5cb4bf0cfabf7e22f050e3704f1ec",
         "status": "complete"
       },
       {
-        "bytes": 28967,
+        "bytes": 28990,
         "ledger_target_path": "source/id-ID/random/hypothesis/BivariateNormal.html",
         "ordinal": 27,
         "relative_path": "random/hypothesis/BivariateNormal.html",
-        "sha256": "989484b9977c0b4c45fd0d9a92e7395e13afac36d0592b190e8c1e450cbdb371",
+        "sha256": "2ec437e2ad4bac89890c7f9b8638a6d6084b19c3dae2927240fae02a14cbe96b",
         "status": "complete"
       },
       {
-        "bytes": 27218,
+        "bytes": 27241,
         "ledger_target_path": "source/id-ID/random/hypothesis/Likelihood.html",
         "ordinal": 28,
         "relative_path": "random/hypothesis/Likelihood.html",
-        "sha256": "6820733f2c4be519ccf75c4d63f3aad7b3a1dc7c19eb50c14dc150c3a7c4cad1",
+        "sha256": "400271298c3f1e9b10ab04b28bd86ffdf7240e514ad71b8b9d78c6c88ac6c9ae",
         "status": "complete"
       },
       {
-        "bytes": 43445,
+        "bytes": 43468,
         "ledger_target_path": "source/id-ID/random/hypothesis/ChiSquare.html",
         "ordinal": 29,
         "relative_path": "random/hypothesis/ChiSquare.html",
-        "sha256": "60d8904caea827a840db04aad5f7f651ab5c6ed78672e8f0c7fcd577604ff24e",
+        "sha256": "4b6bf06811831105b491ce0df738f9bd8c13de2ac2052cf62310b4f62e098658",
         "status": "complete"
       }
     ]
@@ -7105,9 +7105,9 @@
     "file_count": 67,
     "files": [
       {
-        "bytes": 1442,
+        "bytes": 1492,
         "relative_path": "index.html",
-        "sha256": "b0a8c8bfe64aa05db5a5320d19a12ffce938cf5aec909f3d8794844b0321ba0e"
+        "sha256": "c5539470293e03f0c382999f2c7c0bdc31ef786b16c8038eed513922aacd45a9"
       },
       {
         "bytes": 7048,
@@ -7115,9 +7115,9 @@
         "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
       },
       {
-        "bytes": 1396,
+        "bytes": 1978,
         "relative_path": "licenses/index.html",
-        "sha256": "3b4d2d544e79bd6cbf5ecec73314de7eeaf0007861927ec552650c8ecd709184"
+        "sha256": "6c2c9f19c398c55a4ad2abdfdfeee211f15eabd361029e9b31dedf0a751ea690"
       },
       {
         "bytes": 11358,
@@ -7140,39 +7140,39 @@
         "sha256": "006372877a2b384e20c3e1a364ddde4791890ad02020f654c22372206891b00b"
       },
       {
-        "bytes": 25254,
+        "bytes": 25279,
         "relative_path": "random/hypothesis/Bernoulli.html",
-        "sha256": "168ff2a166b5edb072769ce0f864643c885ee7d21d86fdaa2d5b972d6f8b63b6"
+        "sha256": "70f8e25693645a1f9eb17aa4a431ab58d8d5cb4bf0cfabf7e22f050e3704f1ec"
       },
       {
-        "bytes": 28967,
+        "bytes": 28990,
         "relative_path": "random/hypothesis/BivariateNormal.html",
-        "sha256": "989484b9977c0b4c45fd0d9a92e7395e13afac36d0592b190e8c1e450cbdb371"
+        "sha256": "2ec437e2ad4bac89890c7f9b8638a6d6084b19c3dae2927240fae02a14cbe96b"
       },
       {
-        "bytes": 43445,
+        "bytes": 43468,
         "relative_path": "random/hypothesis/ChiSquare.html",
-        "sha256": "60d8904caea827a840db04aad5f7f651ab5c6ed78672e8f0c7fcd577604ff24e"
+        "sha256": "4b6bf06811831105b491ce0df738f9bd8c13de2ac2052cf62310b4f62e098658"
       },
       {
-        "bytes": 11004,
+        "bytes": 11029,
         "relative_path": "random/hypothesis/index.html",
-        "sha256": "b62fab08942335d949d1215343b940deae14c53d0838546b822f94bc525a1f92"
+        "sha256": "a8cad1d3cea3ae86b8a365375e951866042010350d99e86071f495d2f4608f1a"
       },
       {
-        "bytes": 22835,
+        "bytes": 22858,
         "relative_path": "random/hypothesis/Introduction.html",
-        "sha256": "9f7f70b22feb389a995fc6a672a1205bdb8d1b9be5904d20b393d92cfdf572b6"
+        "sha256": "0c51225f56cf1f7807e38e34294f7dc9407dd18fae39a9bd63d7b7d70a97ac43"
       },
       {
-        "bytes": 27218,
+        "bytes": 27241,
         "relative_path": "random/hypothesis/Likelihood.html",
-        "sha256": "6820733f2c4be519ccf75c4d63f3aad7b3a1dc7c19eb50c14dc150c3a7c4cad1"
+        "sha256": "400271298c3f1e9b10ab04b28bd86ffdf7240e514ad71b8b9d78c6c88ac6c9ae"
       },
       {
-        "bytes": 45674,
+        "bytes": 45697,
         "relative_path": "random/hypothesis/Normal.html",
-        "sha256": "950c0a21622a7a4fc0619e5dc6880cdfa6925ad6e43fac4013d4e3cffb7ccf14"
+        "sha256": "9f7c652cab218d49948fec1b80d37244d3373a306d80cafe04b35c9c44e70469"
       },
       {
         "bytes": 396,
@@ -7265,9 +7265,9 @@
         "sha256": "a96973b1d6244414477f95fa88ff970af1396bf0c4c1cf7528789e5a64e42e78"
       },
       {
-        "bytes": 2150,
+        "bytes": 2171,
         "relative_path": "random/interval/Tails-id.svg",
-        "sha256": "b218a05a39687f1e5c7bf0a14c1702b49e6ce24129e378ede2bcfa7a9fe2c151"
+        "sha256": "7d535ff5e1f3f69b55b5491f61145d441f7b7a7a055825b6b5399930432b28e5"
       },
       {
         "bytes": 1843,
@@ -7442,8 +7442,8 @@
     ],
     "manifest_bytes": 6646,
     "manifest_path": "build/FIRST_UNIT_MANIFEST.csv",
-    "manifest_sha256": "39505336959c82717981cc21f26b0353d435059042bc57a61976280b440a561e",
-    "total_bytes": 2962395
+    "manifest_sha256": "b085087113af99c1c640689dece0ba644679092fad5900389559cecd340717b7",
+    "total_bytes": 2963213
   },
   "reader_customizations": [
     {
@@ -7464,14 +7464,14 @@
   "schema": "o006.random.complete-core-build.v1",
   "scripts": {
     "build": {
-      "bytes": 145823,
+      "bytes": 146458,
       "path": "scripts/build_first_unit.py",
-      "sha256": "c15dd7d8fc492d401db00d73f43452c92157b7ea6c79ba58cdbc9bc30d77fcde"
+      "sha256": "e1478e5e2502c04c0b0134e2900c39f4a09b1ba44945952cb0778c57787b3b6c"
     },
     "qa": {
       "bytes": 143099,
       "path": "scripts/qa_first_unit.py",
-      "sha256": "2af638075a8dd1afb45c254614957789b4f6ce6c7cff925c65ecb00242c5d680"
+      "sha256": "6bdf692f62fe89f612225558a263fa1bf55cf0e31d28a756ccd98ae4f1960b22"
     }
   },
   "translation_ledger": {
@@ -7509,7 +7509,7 @@
       28,
       29
     ],
-    "sha256": "5404f35ddafcf7b58311e61f1d416544d1e41470a46bf8d6cd685401cdd77170",
+    "sha256": "fc2460ddb5aac8dbf1f4c2b17c1e1ab2029e3dcb62b57d0d6deeb375f46d6d31",
     "verified_rows": [
       {
         "ordinal": 1,
@@ -7737,9 +7737,9 @@
         "source_path": "random/hypothesis/index.html",
         "source_sha256": "4965a9bfd13b94d932cdd44268b3322078f1e9fce934173c84e170c6a6d6ed1f",
         "status": "complete",
-        "target_bytes": 11004,
+        "target_bytes": 11029,
         "target_path": "source/id-ID/random/hypothesis/index.html",
-        "target_sha256": "b62fab08942335d949d1215343b940deae14c53d0838546b822f94bc525a1f92"
+        "target_sha256": "a8cad1d3cea3ae86b8a365375e951866042010350d99e86071f495d2f4608f1a"
       },
       {
         "ordinal": 24,
@@ -7747,9 +7747,9 @@
         "source_path": "random/hypothesis/Introduction.html",
         "source_sha256": "fb05a9d71b55ba113e2f71afa052bc059b35f2c5b6946012c19ecbc693faab1a",
         "status": "complete",
-        "target_bytes": 22835,
+        "target_bytes": 22858,
         "target_path": "source/id-ID/random/hypothesis/Introduction.html",
-        "target_sha256": "9f7f70b22feb389a995fc6a672a1205bdb8d1b9be5904d20b393d92cfdf572b6"
+        "target_sha256": "0c51225f56cf1f7807e38e34294f7dc9407dd18fae39a9bd63d7b7d70a97ac43"
       },
       {
         "ordinal": 25,
@@ -7757,9 +7757,9 @@
         "source_path": "random/hypothesis/Normal.html",
         "source_sha256": "fd7bc50171fc51310f41e9132005b66cdbbd31bf507a70a0246394b05a379ab2",
         "status": "complete",
-        "target_bytes": 45674,
+        "target_bytes": 45697,
         "target_path": "source/id-ID/random/hypothesis/Normal.html",
-        "target_sha256": "950c0a21622a7a4fc0619e5dc6880cdfa6925ad6e43fac4013d4e3cffb7ccf14"
+        "target_sha256": "9f7c652cab218d49948fec1b80d37244d3373a306d80cafe04b35c9c44e70469"
       },
       {
         "ordinal": 26,
@@ -7767,9 +7767,9 @@
         "source_path": "random/hypothesis/Bernoulli.html",
         "source_sha256": "a3691cdf98c1b182bf434ec94479cfea344e1e555c5928ee74555ff09ce0e603",
         "status": "complete",
-        "target_bytes": 25254,
+        "target_bytes": 25279,
         "target_path": "source/id-ID/random/hypothesis/Bernoulli.html",
-        "target_sha256": "168ff2a166b5edb072769ce0f864643c885ee7d21d86fdaa2d5b972d6f8b63b6"
+        "target_sha256": "70f8e25693645a1f9eb17aa4a431ab58d8d5cb4bf0cfabf7e22f050e3704f1ec"
       },
       {
         "ordinal": 27,
@@ -7777,9 +7777,9 @@
         "source_path": "random/hypothesis/BivariateNormal.html",
         "source_sha256": "4a1e7607fc2ca8d18704b5cf8a9edecb5bc45556399ea6bb9ed4965c9d7669f8",
         "status": "complete",
-        "target_bytes": 28967,
+        "target_bytes": 28990,
         "target_path": "source/id-ID/random/hypothesis/BivariateNormal.html",
-        "target_sha256": "989484b9977c0b4c45fd0d9a92e7395e13afac36d0592b190e8c1e450cbdb371"
+        "target_sha256": "2ec437e2ad4bac89890c7f9b8638a6d6084b19c3dae2927240fae02a14cbe96b"
       },
       {
         "ordinal": 28,
@@ -7787,9 +7787,9 @@
         "source_path": "random/hypothesis/Likelihood.html",
         "source_sha256": "60b047835a3f644cd2317c8ab984b8d41ae7669f53c1d32a79705942670b9b04",
         "status": "complete",
-        "target_bytes": 27218,
+        "target_bytes": 27241,
         "target_path": "source/id-ID/random/hypothesis/Likelihood.html",
-        "target_sha256": "6820733f2c4be519ccf75c4d63f3aad7b3a1dc7c19eb50c14dc150c3a7c4cad1"
+        "target_sha256": "400271298c3f1e9b10ab04b28bd86ffdf7240e514ad71b8b9d78c6c88ac6c9ae"
       },
       {
         "ordinal": 29,
@@ -7797,13 +7797,13 @@
         "source_path": "random/hypothesis/ChiSquare.html",
         "source_sha256": "379cf5939801c94b251884c0c82f0e6efc7ecce35cec11a645881d7ca9c7a6aa",
         "status": "complete",
-        "target_bytes": 43445,
+        "target_bytes": 43468,
         "target_path": "source/id-ID/random/hypothesis/ChiSquare.html",
-        "target_sha256": "60d8904caea827a840db04aad5f7f651ab5c6ed78672e8f0c7fcd577604ff24e"
+        "target_sha256": "4b6bf06811831105b491ce0df738f9bd8c13de2ac2052cf62310b4f62e098658"
       }
     ]
   },
-  "translation_provenance": "OpenAI Codex gpt-5.6-sol, Ultra",
+  "translation_provenance": "OpenAI Codex (gpt-5.6-sol dengan reasoning effort ultra)",
   "transport_hardening": [
     {
       "original_href": "http://www.google.com/search?q=Introduction+to+Probability+and+Mathematical+Statistics,+Bain,+Engelhardt",
